@@ -53,6 +53,18 @@ print("coloré automatiquement")
 ```
 ````
 
+## Le pense-bête Markdown
+
+Pas besoin de connaître la syntaxe par cœur : clique le bouton
+**? Aide Markdown** en bas à gauche de la sidebar.
+
+Le panneau liste toute la syntaxe par catégories (titres, emphase, listes,
+code, liens, tableaux…). Mieux : **clique un élément pour l'insérer
+directement dans ta note** à la position du curseur — le texte d'exemple est
+présélectionné, tu tapes immédiatement par-dessus.
+
+Sans note ouverte, le panneau sert de simple référence.
+
 ## Raccourcis et astuces
 
 - La recherche en haut de la liste filtre les notes de la vue courante

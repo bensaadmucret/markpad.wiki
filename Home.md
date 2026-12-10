@@ -19,6 +19,7 @@ légère, rapide, offline-first, avec synchronisation cloud.
 - 🔍 Recherche plein texte instantanée, même hors ligne
 - ☁️ Sync multi-appareils offline-first — tu peux tout utiliser sans réseau
 - 🗑 Corbeille en deux temps, aucune suppression sans confirmation
+- ❓ Pense-bête Markdown intégré — insertion de la syntaxe au clic
 
 ## Liens
 
